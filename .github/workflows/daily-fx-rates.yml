@@ -55,8 +55,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/fx_rates.csv data/fx_rates.json data/status.json data/errors.jsonl logs/alerts.log || true
-          if ! git diff --cached --quiet; then
+          for f in data/fx_rates.csv data/fx_rates.json data/status.json data/errors.jsonl logs/alerts.log; do
+            if [ -f "$f" ]; then
+              git add "$f"
+            fi
+          done          if ! git diff --cached --quiet; then
             if [ "${{ steps.tracker.outcome }}" = "success" ]; then
               git commit -m "chore: update FX rates ($(TZ=Asia/Singapore date +%Y-%m-%d))"
             else

@@ -59,7 +59,8 @@ jobs:
             if [ -f "$f" ]; then
               git add "$f"
             fi
-          done          if ! git diff --cached --quiet; then
+          done
+          if ! git diff --cached --quiet; then
             if [ "${{ steps.tracker.outcome }}" = "success" ]; then
               git commit -m "chore: update FX rates ($(TZ=Asia/Singapore date +%Y-%m-%d))"
             else

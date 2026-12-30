@@ -507,5 +507,124 @@
         "buying_od": 11.76
       }
     ]
+  },
+  {
+    "fetched_at": "2026-12-30T10:31:35+08:00",
+    "fetched_date": "2026-12-30",
+    "fetched_time": "10:31:35",
+    "fetched_timezone": "Asia/Singapore",
+    "page_date": "2026-12-30",
+    "page_time": "",
+    "page_timezone": "Asia/Singapore",
+    "page_timestamp": "Effective Date: 30 December 2026",
+    "source_bank": "Maybank",
+    "source_url": "https://sslsecure.maybank.com.sg/cgi-bin/mbs/JSPscripts/mbb_rates/fx_rate.jsp",
+    "currency_count": 13,
+    "rates": [
+      {
+        "code": "USD",
+        "foreign_currency": "US DOLLAR",
+        "unit": 1,
+        "selling_tt_od": 1.3169,
+        "buying_tt": 1.2869,
+        "buying_od": 1.2814
+      },
+      {
+        "code": "GBP",
+        "foreign_currency": "STERLING POUND",
+        "unit": 1,
+        "selling_tt_od": 1.6765,
+        "buying_tt": 1.6334,
+        "buying_od": 1.6279
+      },
+      {
+        "code": "AUD",
+        "foreign_currency": "AUSTRALIAN DOLLAR",
+        "unit": 1,
+        "selling_tt_od": 0.8657,
+        "buying_tt": 0.8277,
+        "buying_od": 0.8222
+      },
+      {
+        "code": "CAD",
+        "foreign_currency": "CANADIAN DOLLAR",
+        "unit": 1,
+        "selling_tt_od": 0.913,
+        "buying_tt": 0.8866,
+        "buying_od": 0.8811
+      },
+      {
+        "code": "NZD",
+        "foreign_currency": "NEW ZEALAND DOLLAR",
+        "unit": 1,
+        "selling_tt_od": 0.7166,
+        "buying_tt": 0.6814,
+        "buying_od": 0.6759
+      },
+      {
+        "code": "EUR",
+        "foreign_currency": "EURO",
+        "unit": 1,
+        "selling_tt_od": 1.4028,
+        "buying_tt": 1.3666,
+        "buying_od": 1.3611
+      },
+      {
+        "code": "JPY",
+        "foreign_currency": "JAPANESE YEN",
+        "unit": 100,
+        "selling_tt_od": 0.8187,
+        "buying_tt": 0.7915,
+        "buying_od": 0.7875
+      },
+      {
+        "code": "HKD",
+        "foreign_currency": "HONG KONG DOLLAR",
+        "unit": 100,
+        "selling_tt_od": 16.94,
+        "buying_tt": 16.41,
+        "buying_od": 16.21
+      },
+      {
+        "code": "INR",
+        "foreign_currency": "INDIAN RUPEES",
+        "unit": 100,
+        "selling_tt_od": 1.5,
+        "buying_tt": 1.23,
+        "buying_od": 0.93
+      },
+      {
+        "code": "CHF",
+        "foreign_currency": "SWISS FRANC",
+        "unit": 100,
+        "selling_tt_od": 152.21,
+        "buying_tt": 148.06,
+        "buying_od": 147.46
+      },
+      {
+        "code": "DKK",
+        "foreign_currency": "DANISH KRONE",
+        "unit": 100,
+        "selling_tt_od": 18.94,
+        "buying_tt": 18.25,
+        "buying_od": 18.18
+      },
+      {
+        "code": "NOK",
+        "foreign_currency": "NORWEGIAN KRONE",
+        "unit": 100,
+        "selling_tt_od": 13.46,
+        "buying_tt": 12.79,
+        "buying_od": 12.72
+      },
+      {
+        "code": "SEK",
+        "foreign_currency": "SWEDISH KRONA",
+        "unit": 100,
+        "selling_tt_od": 12.64,
+        "buying_tt": 12.01,
+        "buying_od": 11.71
+      }
+    ]
   }
 ]

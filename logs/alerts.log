@@ -1,0 +1,4 @@
+[2026-12-31T10:30:58+08:00] [ALERT] FX Rate Extraction Failed (Maybank) | Failed to retrieve Maybank FX rates from https://sslsecure.maybank.com.sg/cgi-bin/mbs/JSPscripts/mbb_rates/fx_rate.jsp.
+Error: Failed to fetch https://sslsecure.maybank.com.sg/cgi-bin/mbs/JSPscripts/mbb_rates/fx_rate.jsp after 3 attempts. Last error: HTTP Error 403: Forbidden
+Consecutive failures: 1
+Last success: 2026-12-30T16:30:44+08:00

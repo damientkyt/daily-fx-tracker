@@ -1,10 +1,10 @@
 {
-  "last_run_at": "2026-12-30T16:30:44+08:00",
-  "status": "ok",
-  "message": "Skipped duplicate snapshot from Maybank (Effective Date: 30 December 2026); already recorded.",
+  "last_run_at": "2026-12-31T10:30:58+08:00",
+  "status": "failed",
+  "message": "Failed to fetch https://sslsecure.maybank.com.sg/cgi-bin/mbs/JSPscripts/mbb_rates/fx_rate.jsp after 3 attempts. Last error: HTTP Error 403: Forbidden",
   "source_bank": "Maybank",
   "source_url": "https://sslsecure.maybank.com.sg/cgi-bin/mbs/JSPscripts/mbb_rates/fx_rate.jsp",
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "last_success_at": "2026-12-30T16:30:44+08:00",
   "last_page_timestamp": "Effective Date: 30 December 2026",
   "last_currency_count": 13
